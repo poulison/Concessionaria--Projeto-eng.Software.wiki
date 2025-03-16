@@ -95,3 +95,79 @@
 | **Detalhamento do passo a passo da tarefa** | A concessionária recebe o carro para poder entregá-lo ao cliente |
 | **Dados de saída** | Envia mensagem para o cliente |
 
+| Nome da Tarefa | Agendamento |
+|---------------|------------|
+| **Dados de entrada** | Mensagem para o cliente |
+| **Detalhamento do passo a passo da tarefa** | Entram de acordo em uma data para o recebimento do carro por parte do cliente |
+| **Dados de saída** | Data marcada do recebimento |
+
+| Nome da Tarefa | Apresentação do veículo |
+|---------------|------------------------|
+| **Dados de entrada** | Data da apresentação |
+| **Detalhamento do passo a passo da tarefa** | É apresentado para o cliente o funcionamento e todos os detalhes sobre o carro |
+| **Dados de saída** | Dados e funcionamento do carro |
+
+| Nome da Tarefa | Apresenta as garantias e adicionais |
+|---------------|----------------------------------|
+| **Dados de entrada** | Dados sobre o funcionamento do carro |
+| **Detalhamento do passo a passo da tarefa** | Apresenta ao cliente todos os tipos de garantias e seus valores |
+| **Dados de saída** | Informações sobre garantia |
+
+| Nome da Tarefa | Analisa e assina as garantias |
+|---------------|------------------------------|
+| **Dados de entrada** | Informações sobre garantia |
+| **Detalhamento do passo a passo da tarefa** | Cliente analisa a proposta enviada pelo vendedor e assina de acordo com seus interesses / necessidades |
+| **Dados de saída** | Escolha sobre qual processo de garantia ele prefere |
+
+| Nome da Tarefa | Explica revisões necessárias periodicamente |
+|---------------|-----------------------------------------|
+| **Dados de entrada** | - |
+| **Detalhamento do passo a passo da tarefa** | São explicadas ao cliente as revisões necessárias e a concessionária agenda os serviços periodicamente |
+| **Dados de saída** | Agendamento das revisões |
+
+| Nome da Tarefa | Buscar Veículo |
+|---------------|--------------|
+| **Dados de entrada** | Data do recebimento |
+| **Detalhamento do passo a passo da tarefa** | Cliente vai até a concessionária para receber o veículo |
+| **Dados de saída** | Cliente busca o carro |
+
+---
+
+## Processo de Estoque  
+
+| Nome da Tarefa | Processo de checagem de estoque |
+|---------------|--------------------------------|
+| **Dados de entrada** | Início |
+| **Detalhamento do passo a passo da tarefa** | Fornecedor checa a quantidade de carros no estoque |
+| **Dados de saída** | Número de carros no estoque |
+
+| Nome da Tarefa | Requisita o histórico de vendas do mês |
+|---------------|--------------------------------------|
+| **Dados de entrada** | Recebe o número de carros no estoque |
+| **Detalhamento do passo a passo da tarefa** | Fornecedor requisita o histórico de vendas do mês para o vendedor |
+| **Dados de saída** | Envia uma solicitação do histórico de vendas |
+
+| Nome da Tarefa | Fornece o histórico a eles |
+|---------------|-------------------------|
+| **Dados de entrada** | Recebe a solicitação |
+| **Detalhamento do passo a passo da tarefa** | O vendedor envia o histórico para o fornecedor |
+| **Dados de saída** | Envia o histórico de vendas |
+
+| Nome da Tarefa | Verifica o estoque |
+|---------------|------------------|
+| **Dados de entrada** | Recebe o histórico de vendas |
+| **Detalhamento do passo a passo da tarefa** | O fornecedor verifica o estoque de acordo com o histórico recebido para conferir se os números batem |
+| **Dados de saída** | Envia o resultado da checagem |
+
+| Nome da Tarefa | Caso esteja tudo correto, atualiza o sistema |
+|---------------|--------------------------------------|
+| **Dados de entrada** | Recebe o resultado da checagem |
+| **Detalhamento do passo a passo da tarefa** | O fornecedor atualiza o sistema caso a verificação ocorra conforme o planejado |
+| **Dados de saída** | Atualização do sistema |
+
+| Nome da Tarefa | Caso necessário, produz o que falta |
+|---------------|----------------------------------|
+| **Dados de entrada** | Recebe os números do estoque |
+| **Detalhamento do passo a passo da tarefa** | Caso algum carro esteja em falta no estoque, o fornecedor produz mais |
+| **Dados de saída** | Envia os carros que faltam |
+
