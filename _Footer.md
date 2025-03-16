@@ -1,3 +1,2 @@
-# Bem vindo ao Consorcio 
-
-Estamos montando um processo de uma consecionaria para criar algo mais pratico para melhorar a venda de carros 
+## Modelagem do processo de venda
+![image](https://github.com/user-attachments/assets/3b144806-57bf-403c-a50a-85462c485fe3)
