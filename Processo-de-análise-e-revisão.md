@@ -2,7 +2,8 @@
   O processo envolve diferentes etapas fundamentais para o funcionamento da concessionária. Serão detalhados os processos de venda, pagamento, entrega e controle de estoque. Cada etapa será analisada para garantir eficiência e organização, desde o primeiro contato com o cliente até a finalização da entrega do veículo, assegurando também a correta gestão dos estoques.
 
 -Processo de Venda de Veículo
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -14,11 +15,16 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=Originator content="Microsoft Word 15">
 <link rel=File-List
 href="file:///C:/Users/victo/AppData/Local/Packages/oice_16_974fa576_32c1d314_1b27/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
-<!--[if gte mso 9]><xml>
- <o:OfficeDocumentSettings>
-  <o:AllowPNG/>
- </o:OfficeDocumentSettings>
-</xml><![endif]-->
+<link rel=Edit-Time-Data
+href="file:///C:/Users/victo/AppData/Local/Packages/oice_16_974fa576_32c1d314_1b27/AC/Temp/msohtmlclip1/01/clip_editdata.mso">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
 <link rel=themeData
 href="file:///C:/Users/victo/AppData/Local/Packages/oice_16_974fa576_32c1d314_1b27/AC/Temp/msohtmlclip1/01/clip_themedata.thmx">
 <link rel=colorSchemeMapping
@@ -27,7 +33,7 @@ href="file:///C:/Users/victo/AppData/Local/Packages/oice_16_974fa576_32c1d314_1b
  <w:WordDocument>
   <w:View>Normal</w:View>
   <w:Zoom>0</w:Zoom>
-  <w:TrackMoves/>
+  <w:TrackMoves>false</w:TrackMoves>
   <w:TrackFormatting/>
   <w:HyphenationZone>21</w:HyphenationZone>
   <w:PunctuationKerning/>
@@ -50,6 +56,7 @@ href="file:///C:/Users/victo/AppData/Local/Packages/oice_16_974fa576_32c1d314_1b
    <w:DontFlipMirrorIndents/>
    <w:OverrideTableStyleHps/>
   </w:Compatibility>
+  <w:DoNotOptimizeForBrowser/>
   <m:mathPr>
    <m:mathFont m:val="Cambria Math"/>
    <m:brkBin m:val="before"/>
@@ -689,10 +696,11 @@ href="file:///C:/Users/victo/AppData/Local/Packages/oice_16_974fa576_32c1d314_1b
 	{mso-style-type:export-only;
 	text-align:justify;}
 @page WordSection1
-	{size:612.0pt 792.0pt;
-	margin:70.85pt 3.0cm 70.85pt 3.0cm;
-	mso-header-margin:36.0pt;
-	mso-footer-margin:36.0pt;
+	{size:21.0cm 842.0pt;
+	margin:70.9pt 70.9pt 70.9pt 70.9pt;
+	mso-header-margin:35.45pt;
+	mso-footer-margin:35.45pt;
+	mso-page-numbers:1;
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
@@ -729,6 +737,11 @@ Detalhamento do passo a passo da tarefa: | Cliente Requisita ao vendedor qual os
 Dados de Saída: | Requerimento dos carros disponíveis
 
 
+</w:Sdt>
+
+<p class=MsoNormal style='margin-left:0cm;text-indent:-.1pt'><span lang=EN-US><o:p>&nbsp;</o:p></span></p>
+
+<p class=MsoNormal style='margin-left:0cm;text-indent:-.1pt'><span lang=EN-US><o:p>&nbsp;</o:p></span></p>
 
 <!--EndFragment-->
 </body>
