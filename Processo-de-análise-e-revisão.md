@@ -1,0 +1,2 @@
+- Detalhamento das tarefas do processo de uma concessionária  
+  O processo envolve diferentes etapas fundamentais para o funcionamento da concessionária. Serão detalhados os processos de venda, pagamento, entrega e controle de estoque. Cada etapa será analisada para garantir eficiência e organização, desde o primeiro contato com o cliente até a finalização da entrega do veículo, assegurando também a correta gestão dos estoques.
