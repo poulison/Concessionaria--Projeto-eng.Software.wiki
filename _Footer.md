@@ -15,6 +15,9 @@ Nos pensamos em construir um sistema unificado de concessionária, onde todos os
 
 ## Integrantes
 Eric Song Watanabe
+
 Paulo Andre de Oliveira Hirata
+
 Victor Merker Binda
+
 Victor Pimentel Lario
