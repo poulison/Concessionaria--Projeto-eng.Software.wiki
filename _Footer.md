@@ -12,3 +12,9 @@ O problema que buscamos abordar com o nosso projeto, é que o processo de compra
 ## Solução que pensamos
 
 Nos pensamos em construir um sistema unificado de concessionária, onde todos os processos seriam realizados pela concessionária diretamente, sem dependência de terceiros assim podendo prover uma maior agilidade nos processos alem de uma experiencia melhor para os compradores.
+
+## Integrantes
+Eric Song Watanabe
+Paulo Andre de Oliveira Hirata
+Victor Merker Binda
+Victor Pimentel Lario
